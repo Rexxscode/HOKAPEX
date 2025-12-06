@@ -1,0 +1,14 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles untuk transisi smooth */
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Atau jika ingin transisi lebih spesifik */
+html {
+  transition: background-color 0.3s ease;
+}
